@@ -1,4 +1,4 @@
-# Day 001：LLM 基础——Token
+# AI 开源项目分析：Hermes Agent Loop 与 Messages 构造链路追踪
 
 ## 🎯 今日目标
 
@@ -6,9 +6,9 @@
 
 ## 📚 今日学习
 ### 1、Hermes的CLI中hermes_cli/main.py是入口吗？
-![img_1.png](img_1.png)
+![img_1.png](assets/img_1.png)
 如果你指的是 hermes_cli/main.py，可以把它理解成 Hermes 的 CLI（命令行客户端）入口。
-![img_2.png](img_2.png)
+![img_2.png](assets/img_2.png)
 但这里要区分两个概念：
 ```text
 用户在终端执行命令
@@ -167,7 +167,7 @@ LLM API
 cli.py
 hermes_cli/
 ```
-![img_3.png](img_3.png)
+![img_3.png](assets/img_3.png)
 
 而官方贡献指南现在明确把：
 ```jupyter
@@ -237,7 +237,7 @@ post-turn hooks
 ```text
 def run_conversation(...)
 ```
-![img_4.png](img_4.png)
+![img_4.png](assets/img_4.png)
 
 
 然后围绕这个方法建立调用链。

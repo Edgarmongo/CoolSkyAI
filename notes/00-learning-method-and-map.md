@@ -42,13 +42,13 @@
 
 
 我们的第一条主线就是：
-![img.png](img.png)
+![img.png](assets/img.png)
 
 然后第二条：
-![img_1.png](img_1.png)
+![img_1.png](assets/img_1.png)
 
 第三条：
-![img_3.png](img_3.png)
+![img_3.png](assets/img_3.png)
 
 
 
