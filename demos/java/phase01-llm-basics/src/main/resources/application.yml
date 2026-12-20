@@ -1,0 +1,22 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: phase01-llm-basics
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:demo-not-set}
+      base-url: ${OPENAI_BASE_URL:https://api.openai.com}
+      chat:
+        options:
+          model: ${OPENAI_MODEL:gpt-4o-mini}
+          temperature: ${OPENAI_TEMPERATURE:0.7}
+          max-tokens: ${OPENAI_MAX_TOKENS:512}
+
+coolskyai:
+  llm:
+    default-system-prompt: "你是一名资深 Java 与 AI 应用开发导师，请用简洁、准确的中文回答问题，必要时结合 Java 后端概念做类比。"
+    default-encoding: o200k_base
+    context-window-limit: 128000
+    reserve-output-tokens: 1024
