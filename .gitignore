@@ -1,0 +1,41 @@
+# Environment secrets (never commit real API keys)
+.env
+.env.local
+.env.*.local
+
+# IntelliJ IDEA & IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
